@@ -1,0 +1,2071 @@
+{
+ "dur": 165.4333,
+ "lang": "en",
+ "style": "dossier",
+ "vertical": false,
+ "voice": "voice/arabs_en.wav",
+ "voiceAt": 0.5,
+ "bed": "sfx/drone.wav",
+ "bedVol": 0.05,
+ "autoSfx": true,
+ "whooshGap": 3,
+ "sfx": [],
+ "segs": [
+  {
+   "t0": 0.0,
+   "t1": 4.9667,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/assyria.json",
+   "mapLight": {
+    "at": 99,
+    "dur": 1.6,
+    "from": 0.38
+   },
+   "cam": [
+    {
+     "t": 0.0,
+     "ll": [
+      39.5,
+      33.5
+     ],
+     "z": 0.95,
+     "r": -1
+    },
+    {
+     "t": 2.479,
+     "ll": [
+      39.5,
+      33.4
+     ],
+     "z": 1.02
+    },
+    {
+     "t": 4.958,
+     "ll": [
+      39,
+      33
+     ],
+     "z": 0.9,
+     "r": 0.6
+    }
+   ],
+   "titles": [
+    {
+     "ll": [
+      39.5,
+      35.2
+     ],
+     "text": "The First Arab",
+     "times": [
+      0.477,
+      0.82
+     ],
+     "at": 0.477,
+     "size": 150,
+     "lineAt": 1.335
+    }
+   ],
+   "counters": [
+    {
+     "ll": [
+      39.5,
+      31.4
+     ],
+     "to": 1000,
+     "at": 3.337,
+     "dur": 1.1,
+     "size": 230,
+     "label": "camels"
+    }
+   ]
+  },
+  {
+   "t0": 4.9667,
+   "t1": 8.6,
+   "kind": "date",
+   "tin": "flash",
+   "day": "Qarqar, Syria",
+   "year": 853,
+   "from": 900,
+   "place": "BC"
+  },
+  {
+   "t0": 8.6,
+   "t1": 19.1667,
+   "kind": "map",
+   "tin": "whip",
+   "map": "maps/assyria.json",
+   "cam": [
+    {
+     "t": 0.005,
+     "ll": [
+      42,
+      35
+     ],
+     "z": 0.85
+    },
+    {
+     "t": 2.782,
+     "ll": [
+      41.5,
+      35.4
+     ],
+     "z": 0.95
+    },
+    {
+     "t": 4.803,
+     "ll": [
+      37.6,
+      35.2
+     ],
+     "z": 1.1,
+     "r": -1
+    },
+    {
+     "t": 7.784,
+     "ll": [
+      37.6,
+      34.8
+     ],
+     "z": 1.15
+    },
+    {
+     "t": 8.995,
+     "ll": [
+      38.2,
+      33.6
+     ],
+     "z": 0.95,
+     "r": 0.8
+    },
+    {
+     "t": 10.559,
+     "ll": [
+      38.2,
+      33.6
+     ],
+     "z": 1
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      43.5,
+      34.9
+     ],
+     "text": "ASSYRIA",
+     "size": 56
+    },
+    {
+     "ll": [
+      42,
+      29.5
+     ],
+     "text": "ARABIA",
+     "size": 90
+    }
+   ],
+   "focus": [
+    {
+     "name": "Assyria",
+     "at": 0.14,
+     "side": "aggressor"
+    }
+   ],
+   "labels": [
+    {
+     "ll": [
+      43.3,
+      36.1
+     ],
+     "lines": [
+      "Shalmaneser III",
+      "king of Assyria"
+     ],
+     "at": 1.295,
+     "red": true,
+     "dx": 10,
+     "dy": -130
+    },
+    {
+     "ll": [
+      36.33,
+      35.74
+     ],
+     "lines": [
+      "Qarqar"
+     ],
+     "at": 5.164,
+     "dx": -190,
+     "dy": -20
+    }
+   ],
+   "arrows": [
+    {
+     "a": [
+      43,
+      36.2
+     ],
+     "b": [
+      36.9,
+      35.8
+     ],
+     "at": 2.566,
+     "dur": 1.2,
+     "bend": -0.15
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      36.33,
+      35.74
+     ],
+     "at": 4.731
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      38.4,
+      32.0
+     ],
+     "text": "Gindibu, the Arab",
+     "at": 9.046,
+     "size": 62
+    }
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       39.6,
+       30.6
+      ],
+      [
+       37.6,
+       33.4
+      ],
+      [
+       36.5,
+       35.3
+      ]
+     ],
+     "at": 7.935,
+     "dur": 2.2,
+     "icon": "dot"
+    }
+   ]
+  },
+  {
+   "t0": 19.1667,
+   "t1": 24.7667,
+   "kind": "desk",
+   "tin": "fade",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": -0.007,
+     "x": 1400,
+     "y": 1050,
+     "z": 0.72
+    },
+    {
+     "t": 2.204,
+     "x": 1400,
+     "y": 1020,
+     "z": 0.8
+    },
+    {
+     "t": 3.202,
+     "x": 1950,
+     "y": 1080,
+     "z": 0.7,
+     "r": 1
+    },
+    {
+     "t": 5.606,
+     "x": 1980,
+     "y": 1080,
+     "z": 0.75
+    }
+   ],
+   "items": [
+    {
+     "id": "k",
+     "kind": "doc",
+     "head": "THE KURKH MONOLITH",
+     "text": "9th century BC.\nVictory stele of\nShalmaneser III,\ntelling of the battle\nof Qarqar.\n\nBritish Museum",
+     "x": 1350,
+     "y": 1080,
+     "w": 900,
+     "aspect": 0.95,
+     "rot": -3,
+     "at": 0.095,
+     "fs": 0.062
+    },
+    {
+     "kind": "note",
+     "x": 2550,
+     "y": 1080,
+     "w": 900,
+     "aspect": 1.6,
+     "rot": 2,
+     "at": 3.313,
+     "text": "The earliest\nknown mention\nof the Arabs",
+     "id": "n",
+     "fs": 0.096
+    }
+   ],
+   "strings": [
+    {
+     "a": "k",
+     "b": "n",
+     "at": 4.359
+    }
+   ]
+  },
+  {
+   "t0": 24.7667,
+   "t1": 41.1333,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/nabat.json",
+   "cam": [
+    {
+     "t": 0.006,
+     "ll": [
+      46,
+      26
+     ],
+     "z": 0.55
+    },
+    {
+     "t": 2.999,
+     "ll": [
+      46,
+      26
+     ],
+     "z": 0.6
+    },
+    {
+     "t": 5.504,
+     "ll": [
+      46,
+      24.5
+     ],
+     "z": 0.62
+    },
+    {
+     "t": 6.404,
+     "ll": [
+      45.5,
+      17.5
+     ],
+     "z": 0.95,
+     "r": -1
+    },
+    {
+     "t": 9.001,
+     "ll": [
+      45.5,
+      17.8
+     ],
+     "z": 1.0
+    },
+    {
+     "t": 10.503,
+     "ll": [
+      41.5,
+      25.5
+     ],
+     "z": 0.9,
+     "r": 1
+    },
+    {
+     "t": 16.301,
+     "ll": [
+      41.5,
+      25.3
+     ],
+     "z": 0.97
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      46,
+      23.8
+     ],
+     "text": "ARABIA",
+     "size": 110
+    }
+   ],
+   "focus": [
+    {
+     "name": "Himyarite Kingdom",
+     "at": 7.378,
+     "side": "focus"
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      45.6,
+      18.9
+     ],
+     "text": "Qahtan",
+     "at": 6.079,
+     "size": 84
+    },
+    {
+     "ll": [
+      41.5,
+      27.6
+     ],
+     "text": "Adnan",
+     "at": 10.072,
+     "size": 84
+    }
+   ],
+   "labels": [
+    {
+     "ll": [
+      44.2,
+      15.3
+     ],
+     "lines": [
+      "father of the southern tribes",
+      "Yemen"
+     ],
+     "at": 7.378,
+     "dx": -160,
+     "dy": 0
+    },
+    {
+     "ll": [
+      41.5,
+      26.4
+     ],
+     "lines": [
+      "father of the northern tribes",
+      "descendant of Ishmael"
+     ],
+     "at": 11.767,
+     "dx": -200,
+     "dy": 0
+    }
+   ],
+   "ovs": [
+    {
+     "kind": "headline",
+     "t0": 24.813,
+     "t1": 27.827,
+     "text": "Who were they? Where from?",
+     "hl": "Where"
+    },
+    {
+     "kind": "tape",
+     "t0": 27.947,
+     "t1": 30.383,
+     "text": "TRADITION",
+     "y": 860
+    }
+   ]
+  },
+  {
+   "t0": 41.1333,
+   "t1": 47.5333,
+   "kind": "desk",
+   "tin": "whip",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": 0.008,
+     "x": 1500,
+     "y": 1050,
+     "z": 0.7
+    },
+    {
+     "t": 2.86,
+     "x": 1650,
+     "y": 1050,
+     "z": 0.75
+    },
+    {
+     "t": 3.722,
+     "x": 1950,
+     "y": 1080,
+     "z": 0.62,
+     "r": 1
+    },
+    {
+     "t": 6.417,
+     "x": 1950,
+     "y": 1080,
+     "z": 0.67
+    }
+   ],
+   "items": [
+    {
+     "kind": "note",
+     "x": 1250,
+     "y": 760,
+     "w": 640,
+     "aspect": 2.6,
+     "rot": -4,
+     "at": 0.157,
+     "text": "Qahtan",
+     "id": "a",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 1250,
+     "y": 1400,
+     "w": 640,
+     "aspect": 2.6,
+     "rot": 3,
+     "at": 0.704,
+     "text": "Ishmael",
+     "id": "c",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2050,
+     "y": 1400,
+     "w": 640,
+     "aspect": 2.6,
+     "rot": -2,
+     "at": 1.351,
+     "text": "Adnan",
+     "id": "d",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2050,
+     "y": 760,
+     "w": 640,
+     "aspect": 2.6,
+     "rot": 2,
+     "at": 1.782,
+     "text": "southern tribes",
+     "id": "b",
+     "fs": 0.083
+    },
+    {
+     "kind": "note",
+     "x": 2850,
+     "y": 1400,
+     "w": 640,
+     "aspect": 2.6,
+     "rot": 3,
+     "at": 2.213,
+     "text": "northern tribes",
+     "id": "e",
+     "fs": 0.083
+    }
+   ],
+   "strings": [
+    {
+     "a": "a",
+     "b": "b",
+     "at": 2.105
+    },
+    {
+     "a": "c",
+     "b": "d",
+     "at": 2.429
+    },
+    {
+     "a": "d",
+     "b": "e",
+     "at": 2.86
+    }
+   ],
+   "plaques": [
+    {
+     "x": 1950,
+     "y": 1080,
+     "text": "Not confirmed by inscriptions",
+     "at": 5.339,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "t0": 47.5333,
+   "t1": 51.9,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/nabat.json",
+   "cam": [
+    {
+     "t": 0.017,
+     "ll": [
+      42,
+      28
+     ],
+     "z": 0.6
+    },
+    {
+     "t": 4.364,
+     "ll": [
+      39,
+      31
+     ],
+     "z": 0.72
+    }
+   ],
+   "ovs": [
+    {
+     "kind": "thesis",
+     "t0": 47.752,
+     "t1": 51.898,
+     "not": "the trail of ancestors",
+     "yes": "The trail of language"
+    }
+   ]
+  },
+  {
+   "t0": 51.9,
+   "t1": 65.3333,
+   "kind": "desk",
+   "tin": "flash",
+   "world": {
+    "w": 4600,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": -0.002,
+     "x": 1300,
+     "y": 1050,
+     "z": 0.75
+    },
+    {
+     "t": 3.952,
+     "x": 1300,
+     "y": 1050,
+     "z": 0.84
+    },
+    {
+     "t": 5.056,
+     "x": 2150,
+     "y": 1080,
+     "z": 0.75,
+     "r": 1
+    },
+    {
+     "t": 8.773,
+     "x": 2150,
+     "y": 1080,
+     "z": 0.8
+    },
+    {
+     "t": 9.731,
+     "x": 3050,
+     "y": 1080,
+     "z": 0.78,
+     "r": -1
+    },
+    {
+     "t": 13.42,
+     "x": 3050,
+     "y": 1080,
+     "z": 0.84
+    }
+   ],
+   "items": [
+    {
+     "id": "s",
+     "kind": "doc",
+     "head": "STONES OF THE DESERT",
+     "text": "Thousands of short texts,\ncarved by nomads\non rocks and boulders\nin Syria, Jordan\nand northern Arabia.",
+     "x": 1250,
+     "y": 1080,
+     "w": 1000,
+     "aspect": 1.35,
+     "rot": -3,
+     "at": 0.2,
+     "fs": 0.062
+    },
+    {
+     "kind": "note",
+     "x": 2330,
+     "y": 650,
+     "w": 620,
+     "aspect": 2.4,
+     "rot": -3,
+     "at": 7.125,
+     "text": "names",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2380,
+     "y": 1080,
+     "w": 620,
+     "aspect": 2.4,
+     "rot": 2,
+     "at": 7.776,
+     "text": "prayers",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2330,
+     "y": 1510,
+     "w": 720,
+     "aspect": 2.6,
+     "rot": -2,
+     "at": 8.524,
+     "text": "longing",
+     "fs": 0.13
+    },
+    {
+     "kind": "doc",
+     "id": "o",
+     "head": "OLD ARABIC",
+     "text": "Linguists count the\nSafaitic and Hismaic texts\namong the earliest forms\nof Arabic.",
+     "x": 3350,
+     "y": 1080,
+     "w": 880,
+     "aspect": 1.35,
+     "rot": 2,
+     "at": 10.528
+    }
+   ],
+   "pens": [
+    {
+     "x": 3250,
+     "y": 885,
+     "kind": "under",
+     "w": 600,
+     "at": 12.064
+    }
+   ]
+  },
+  {
+   "t0": 65.3333,
+   "t1": 71.4,
+   "kind": "map",
+   "tin": "whip",
+   "map": "maps/nabat.json",
+   "cam": [
+    {
+     "t": -0.013,
+     "ll": [
+      46,
+      22.5
+     ],
+     "z": 0.8
+    },
+    {
+     "t": 1.437,
+     "ll": [
+      46,
+      22.5
+     ],
+     "z": 0.86
+    },
+    {
+     "t": 2.552,
+     "ll": [
+      38,
+      31.6
+     ],
+     "z": 0.95,
+     "r": -1
+    },
+    {
+     "t": 6.057,
+     "ll": [
+      37.8,
+      32
+     ],
+     "z": 1.08
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      46.5,
+      22.3
+     ],
+     "text": "ARABIA",
+     "size": 110
+    },
+    {
+     "ll": [
+      38.5,
+      34.6
+     ],
+     "text": "SYRIA",
+     "size": 64
+    }
+   ],
+   "arrows": [
+    {
+     "a": [
+      45.5,
+      23.6
+     ],
+     "b": [
+      38.4,
+      30.6
+     ],
+     "at": 1.517,
+     "dur": 1.4,
+     "bend": 0.18
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      37.2,
+      32.4
+     ],
+     "at": 2.791
+    },
+    {
+     "ll": [
+      36.4,
+      30.6
+     ],
+     "at": 3.11
+    },
+    {
+     "ll": [
+      38.6,
+      31.6
+     ],
+     "at": 3.428
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      38.2,
+      29.4
+     ],
+     "text": "Early Arabic",
+     "at": 2.823,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "t0": 71.4,
+   "t1": 82.2333,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/nabat.json",
+   "cam": [
+    {
+     "t": -0.01,
+     "ll": [
+      45,
+      27.5
+     ],
+     "z": 0.75
+    },
+    {
+     "t": 1.486,
+     "ll": [
+      47.5,
+      26.6
+     ],
+     "z": 0.95
+    },
+    {
+     "t": 3.229,
+     "ll": [
+      47.8,
+      26.4
+     ],
+     "z": 1
+    },
+    {
+     "t": 4.199,
+     "ll": [
+      53,
+      23.2
+     ],
+     "z": 0.85,
+     "r": 1
+    },
+    {
+     "t": 5.754,
+     "ll": [
+      53,
+      23.2
+     ],
+     "z": 0.9
+    },
+    {
+     "t": 6.834,
+     "ll": [
+      43.5,
+      23.5
+     ],
+     "z": 0.58,
+     "r": -0.6
+    },
+    {
+     "t": 10.828,
+     "ll": [
+      43.5,
+      23.5
+     ],
+     "z": 0.64
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      45,
+      21.2
+     ],
+     "text": "ARABIA",
+     "size": 90
+    }
+   ],
+   "items": [
+    {
+     "id": "c",
+     "kind": "doc",
+     "head": "THE CAMEL",
+     "text": "The one-humped\ndromedary.\nThe animal that opened\nthe desert to people.",
+     "w": 720,
+     "aspect": 1.3,
+     "rot": -3,
+     "at": 2.031,
+     "fs": 0.068,
+     "ll": [
+      47.5,
+      26.6
+     ],
+     "move": [
+      {
+       "t": 3.422,
+       "s": 1,
+       "x": 2085.3,
+       "y": 1040.3999999999999
+      },
+      {
+       "t": 4.044,
+       "s": 0.62,
+       "x": 2416.3,
+       "y": 614.125
+      }
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      55.3,
+      24
+     ],
+     "at": 4.355
+    }
+   ],
+   "labels": [
+    {
+     "ll": [
+      55.3,
+      24
+     ],
+     "lines": [
+      "Wild ancestors",
+      "southeast Arabia"
+     ],
+     "at": 4.433,
+     "red": true,
+     "dx": -330,
+     "dy": 60
+    }
+   ],
+   "routes": [
+    {
+     "pts": [
+      [
+       45.3,
+       15.5
+      ],
+      [
+       43.5,
+       19
+      ],
+      [
+       39.5,
+       25.5
+      ],
+      [
+       36,
+       29.8
+      ]
+     ],
+     "at": 6.937,
+     "dur": 2.6,
+     "icon": "dot",
+     "size": 1.1
+    },
+    {
+     "pts": [
+      [
+       55.3,
+       24
+      ],
+      [
+       49.5,
+       26.5
+      ],
+      [
+       45.5,
+       31.5
+      ]
+     ],
+     "at": 8.166,
+     "dur": 2.2,
+     "icon": "dot",
+     "size": 1.1
+    }
+   ]
+  },
+  {
+   "t0": 82.2333,
+   "t1": 84.7,
+   "kind": "map",
+   "tin": "whip",
+   "map": "maps/assyria.json",
+   "cam": [
+    {
+     "t": -0.005,
+     "ll": [
+      41,
+      32
+     ],
+     "z": 0.75
+    },
+    {
+     "t": 2.462,
+     "ll": [
+      41,
+      31.6
+     ],
+     "z": 0.85
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      42,
+      28.8
+     ],
+     "text": "ARABIA",
+     "size": 90
+    },
+    {
+     "ll": [
+      43.4,
+      35
+     ],
+     "text": "ASSYRIA",
+     "size": 56
+    }
+   ],
+   "land": {
+    "Assyria": "aggressor"
+   },
+   "ovs": [
+    {
+     "kind": "headline",
+     "t0": 82.885,
+     "t1": 84.649,
+     "text": "Queens of the Arabs",
+     "hl": "Queens",
+     "top": 120
+    }
+   ]
+  },
+  {
+   "t0": 84.7,
+   "t1": 87.5,
+   "kind": "date",
+   "tin": "flash",
+   "day": "Tribute to Assyria",
+   "year": 738,
+   "from": 760,
+   "place": "BC"
+  },
+  {
+   "t0": 87.5,
+   "t1": 98.1,
+   "kind": "desk",
+   "tin": "fade",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": 0.015,
+     "x": 1400,
+     "y": 1050,
+     "z": 0.72
+    },
+    {
+     "t": 3.444,
+     "x": 1400,
+     "y": 1050,
+     "z": 0.8
+    },
+    {
+     "t": 4.53,
+     "x": 1900,
+     "y": 1080,
+     "z": 0.68,
+     "r": 1
+    },
+    {
+     "t": 7.139,
+     "x": 1950,
+     "y": 1080,
+     "z": 0.7
+    },
+    {
+     "t": 10.616,
+     "x": 2050,
+     "y": 1080,
+     "z": 0.75
+    }
+   ],
+   "items": [
+    {
+     "id": "q",
+     "kind": "doc",
+     "head": "ANNALS OF ASSYRIA",
+     "text": "Among those who paid\ntribute to King\nTiglath-Pileser III,\nArab queens are\nnamed too.",
+     "x": 1300,
+     "y": 1100,
+     "w": 1000,
+     "aspect": 1.3,
+     "rot": -3,
+     "at": 0.122,
+     "fs": 0.062
+    },
+    {
+     "kind": "note",
+     "x": 2650,
+     "y": 640,
+     "w": 760,
+     "aspect": 3,
+     "rot": -2,
+     "at": 8.139,
+     "text": "gold",
+     "id": "g1",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2700,
+     "y": 1060,
+     "w": 760,
+     "aspect": 3,
+     "rot": 2,
+     "at": 8.899,
+     "text": "camels",
+     "id": "g2",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2650,
+     "y": 1480,
+     "w": 760,
+     "aspect": 3,
+     "rot": -2,
+     "at": 9.812,
+     "text": "incense",
+     "id": "g3",
+     "fs": 0.13
+    }
+   ],
+   "ovs": [
+    {
+     "kind": "name",
+     "t0": 87.943,
+     "t1": 90.835,
+     "title": "Zabibe",
+     "sub": "queen of the Arabs"
+    },
+    {
+     "kind": "name",
+     "t0": 91.052,
+     "t1": 95.182,
+     "title": "Shamsi",
+     "sub": "rebelled against Assyria"
+    }
+   ]
+  },
+  {
+   "t0": 98.1,
+   "t1": 104.8,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/nabat.json",
+   "cam": [
+    {
+     "t": 0.016,
+     "ll": [
+      43,
+      27
+     ],
+     "z": 0.6
+    },
+    {
+     "t": 1.958,
+     "ll": [
+      42,
+      28
+     ],
+     "z": 0.64
+    },
+    {
+     "t": 3.492,
+     "ll": [
+      37.8,
+      29.6
+     ],
+     "z": 1.0,
+     "r": -1
+    },
+    {
+     "t": 6.687,
+     "ll": [
+      38.2,
+      29.8
+     ],
+     "z": 1.06
+    }
+   ],
+   "focus": [
+    {
+     "name": "Nabatean Kingdom",
+     "at": 2.98,
+     "side": "focus"
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      36.4,
+      26.6
+     ],
+     "text": "Kingdom of the Nabataeans",
+     "at": 3.619,
+     "size": 62
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      35.44,
+      30.33
+     ],
+     "at": 5.281
+    }
+   ],
+   "labels": [
+    {
+     "ll": [
+      35.44,
+      30.33
+     ],
+     "lines": [
+      "Petra",
+      "capital"
+     ],
+     "at": 5.92,
+     "size": 44,
+     "dx": 40,
+     "dy": -70
+    }
+   ]
+  },
+  {
+   "t0": 104.8,
+   "t1": 107.7667,
+   "kind": "desk",
+   "tin": "whip",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": -0.013,
+     "x": 1920,
+     "y": 1080,
+     "z": 0.72
+    },
+    {
+     "t": 2.962,
+     "x": 1920,
+     "y": 1080,
+     "z": 0.8
+    }
+   ],
+   "items": [
+    {
+     "kind": "note",
+     "x": 1300,
+     "y": 1080,
+     "w": 800,
+     "aspect": 1.7,
+     "rot": -3,
+     "at": 0.051,
+     "text": "Nabataean\nscript",
+     "id": "l1",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2540,
+     "y": 1080,
+     "w": 800,
+     "aspect": 1.45,
+     "rot": 2,
+     "at": 1.567,
+     "text": "Arabic\nalphabet\nا ب ج د",
+     "id": "l2",
+     "fs": 0.13
+    }
+   ],
+   "strings": [
+    {
+     "a": "l1",
+     "b": "l2",
+     "at": 0.956
+    }
+   ]
+  },
+  {
+   "t0": 107.7667,
+   "t1": 112.0,
+   "kind": "date",
+   "tin": "flash",
+   "day": "Namara, Syria",
+   "year": 328,
+   "from": 280,
+   "place": "AD"
+  },
+  {
+   "t0": 112.0,
+   "t1": 122.2,
+   "kind": "desk",
+   "tin": "fade",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": 0.015,
+     "x": 1450,
+     "y": 1050,
+     "z": 0.7
+    },
+    {
+     "t": 3.653,
+     "x": 1450,
+     "y": 1050,
+     "z": 0.8
+    },
+    {
+     "t": 4.875,
+     "x": 1950,
+     "y": 1080,
+     "z": 0.66,
+     "r": 1
+    },
+    {
+     "t": 10.16,
+     "x": 1980,
+     "y": 1080,
+     "z": 0.72
+    }
+   ],
+   "items": [
+    {
+     "id": "n",
+     "kind": "doc",
+     "head": "THE NAMARA INSCRIPTION",
+     "text": "328 AD.\nNabataean script,\nArabic language.\nTomb of a king.\n\nLouvre, Paris",
+     "x": 1400,
+     "y": 1080,
+     "w": 1000,
+     "aspect": 1.15,
+     "rot": -2,
+     "at": 0.106,
+     "fs": 0.062
+    },
+    {
+     "kind": "note",
+     "x": 2750,
+     "y": 760,
+     "w": 820,
+     "aspect": 2.6,
+     "rot": 2,
+     "at": 4.61,
+     "text": "Imru al-Qays",
+     "id": "i",
+     "fs": 0.104
+    },
+    {
+     "kind": "note",
+     "x": 2750,
+     "y": 1330,
+     "w": 820,
+     "aspect": 2.0,
+     "rot": -2,
+     "at": 8.525,
+     "text": "“King of all\nthe Arabs”",
+     "id": "z",
+     "fs": 0.104
+    }
+   ],
+   "strings": [
+    {
+     "a": "n",
+     "b": "i",
+     "at": 5.18
+    }
+   ],
+   "plaques": [
+    {
+     "x": 2720,
+     "y": 1610,
+     "text": "Disputed translation",
+     "at": 9.407,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "t0": 122.2,
+   "t1": 130.2333,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/namara.json",
+   "cam": [
+    {
+     "t": 0.014,
+     "ll": [
+      43,
+      26
+     ],
+     "z": 0.62
+    },
+    {
+     "t": 3.838,
+     "ll": [
+      43,
+      26
+     ],
+     "z": 0.7
+    },
+    {
+     "t": 8.043,
+     "ll": [
+      42,
+      25
+     ],
+     "z": 0.82
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      37.3,
+      32.9
+     ],
+     "at": 0.337
+    },
+    {
+     "ll": [
+      44.4,
+      32
+     ],
+     "at": 0.485
+    },
+    {
+     "ll": [
+      40,
+      28
+     ],
+     "at": 0.602
+    },
+    {
+     "ll": [
+      38,
+      26.8
+     ],
+     "at": 0.719
+    },
+    {
+     "ll": [
+      45.5,
+      26
+     ],
+     "at": 0.836
+    },
+    {
+     "ll": [
+      49,
+      25
+     ],
+     "at": 0.953
+    },
+    {
+     "ll": [
+      44,
+      17.5
+     ],
+     "at": 1.07
+    },
+    {
+     "ll": [
+      46.7,
+      23.5
+     ],
+     "at": 1.187
+    },
+    {
+     "ll": [
+      42,
+      20
+     ],
+     "at": 1.304
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      42,
+      23.6
+     ],
+     "text": "After the coming of Islam",
+     "at": 6.68,
+     "size": 66
+    }
+   ],
+   "ovs": [
+    {
+     "kind": "headline",
+     "t0": 122.375,
+     "t1": 125.188,
+     "text": "One people?",
+     "hl": "people?",
+     "top": 120
+    },
+    {
+     "kind": "tape",
+     "t0": 125.383,
+     "t1": 128.728,
+     "text": "Did a shared identity form later?",
+     "y": 860
+    }
+   ]
+  },
+  {
+   "t0": 130.2333,
+   "t1": 139.7333,
+   "kind": "map",
+   "tin": "flash",
+   "map": "maps/pre.json",
+   "cam": [
+    {
+     "t": 0.01,
+     "ll": [
+      42,
+      23
+     ],
+     "z": 1.05
+    },
+    {
+     "t": 2.847,
+     "ll": [
+      42,
+      23.4
+     ],
+     "z": 1.2
+    },
+    {
+     "t": 4.393,
+     "ll": [
+      42,
+      26
+     ],
+     "z": 0.95
+    },
+    {
+     "t": 6.026,
+     "ll": [
+      33,
+      30
+     ],
+     "z": 0.52,
+     "r": 0.5
+    },
+    {
+     "t": 9.502,
+     "ll": [
+      33,
+      29.6
+     ],
+     "z": 0.55
+    }
+   ],
+   "markers": [
+    {
+     "ll": [
+      39.83,
+      21.42
+     ],
+     "at": 2.46
+    },
+    {
+     "ll": [
+      39.6,
+      24.47
+     ],
+     "at": 2.653
+    }
+   ],
+   "labels": [
+    {
+     "ll": [
+      39.83,
+      21.42
+     ],
+     "lines": [
+      "Mecca"
+     ],
+     "at": 2.653,
+     "size": 26,
+     "dy": 6
+    },
+    {
+     "ll": [
+      39.6,
+      24.47
+     ],
+     "lines": [
+      "Medina"
+     ],
+     "at": 3.04,
+     "size": 26,
+     "dy": -46
+    }
+   ],
+   "plaques": [
+    {
+     "ll": [
+      53,
+      24.5
+     ],
+     "text": "7th century",
+     "at": 0.137,
+     "size": 70
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      -3,
+      40
+     ],
+     "text": "SPAIN",
+     "size": 44
+    },
+    {
+     "ll": [
+      72.5,
+      27.2
+     ],
+     "text": "INDUS",
+     "size": 44
+    }
+   ],
+   "arrows": [
+    {
+     "a": [
+      39,
+      26
+     ],
+     "b": [
+      36.3,
+      33.3
+     ],
+     "at": 4.586,
+     "dur": 0.7
+    },
+    {
+     "a": [
+      37,
+      31
+     ],
+     "b": [
+      31,
+      30
+     ],
+     "at": 5.281,
+     "dur": 0.6,
+     "bend": -0.15
+    },
+    {
+     "a": [
+      30,
+      30.5
+     ],
+     "b": [
+      8,
+      34.5
+     ],
+     "at": 5.902,
+     "dur": 0.8,
+     "bend": -0.12
+    },
+    {
+     "a": [
+      7,
+      34.3
+     ],
+     "b": [
+      -4.5,
+      38
+     ],
+     "at": 6.895,
+     "dur": 0.8,
+     "bend": -0.2
+    },
+    {
+     "a": [
+      41,
+      27
+     ],
+     "b": [
+      50,
+      32.5
+     ],
+     "at": 5.654,
+     "dur": 0.8,
+     "bend": 0.1
+    },
+    {
+     "a": [
+      51,
+      32.5
+     ],
+     "b": [
+      67.5,
+      27
+     ],
+     "at": 7.392,
+     "dur": 1.0,
+     "bend": 0.12
+    }
+   ]
+  },
+  {
+   "t0": 139.7333,
+   "t1": 144.2,
+   "kind": "desk",
+   "tin": "whip",
+   "world": {
+    "w": 3840,
+    "h": 2160
+   },
+   "cam": [
+    {
+     "t": 0.002,
+     "x": 1920,
+     "y": 1080,
+     "z": 0.62
+    },
+    {
+     "t": 4.46,
+     "x": 1920,
+     "y": 1080,
+     "z": 0.7
+    }
+   ],
+   "items": [
+    {
+     "kind": "note",
+     "x": 1080,
+     "y": 1080,
+     "w": 640,
+     "aspect": 1.5,
+     "rot": -3,
+     "at": 1.934,
+     "text": "faith",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 1920,
+     "y": 1080,
+     "w": 640,
+     "aspect": 1.5,
+     "rot": 2,
+     "at": 2.776,
+     "text": "power",
+     "fs": 0.13
+    },
+    {
+     "kind": "note",
+     "x": 2760,
+     "y": 1080,
+     "w": 640,
+     "aspect": 1.5,
+     "rot": -2,
+     "at": 3.618,
+     "text": "science",
+     "fs": 0.13
+    }
+   ],
+   "cards": [
+    {
+     "x": 1920,
+     "y": 570,
+     "small": "LINGUA FRANCA",
+     "big": "Arabic"
+    }
+   ]
+  },
+  {
+   "t0": 144.2,
+   "t1": 149.7333,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/modern.json",
+   "cam": [
+    {
+     "t": -0.007,
+     "ll": [
+      42,
+      28
+     ],
+     "z": 0.9
+    },
+    {
+     "t": 1.016,
+     "ll": [
+      40,
+      30
+     ],
+     "z": 1.05
+    },
+    {
+     "t": 1.849,
+     "ll": [
+      33,
+      30
+     ],
+     "z": 1.0
+    },
+    {
+     "t": 2.96,
+     "ll": [
+      12,
+      29
+     ],
+     "z": 0.8,
+     "r": -0.6
+    },
+    {
+     "t": 3.932,
+     "ll": [
+      22,
+      27
+     ],
+     "z": 0.55
+    },
+    {
+     "t": 5.529,
+     "ll": [
+      22,
+      27
+     ],
+     "z": 0.6
+    }
+   ],
+   "focus": [
+    {
+     "name": "Syria",
+     "at": 1.572,
+     "side": "ally"
+    },
+    {
+     "name": "Egypt",
+     "at": 2.196,
+     "side": "ally"
+    },
+    {
+     "name": "Libya",
+     "at": 2.821,
+     "side": "ally"
+    },
+    {
+     "name": "Tunisia",
+     "at": 2.995,
+     "side": "ally"
+    },
+    {
+     "name": "Algeria",
+     "at": 3.169,
+     "side": "ally"
+    },
+    {
+     "name": "Morocco",
+     "at": 3.342,
+     "side": "ally"
+    }
+   ],
+   "names": [
+    {
+     "ll": [
+      38.6,
+      34.6
+     ],
+     "text": "SYRIA",
+     "size": 26
+    },
+    {
+     "ll": [
+      29.5,
+      26.5
+     ],
+     "text": "EGYPT",
+     "size": 44
+    },
+    {
+     "ll": [
+      9,
+      28
+     ],
+     "text": "NORTH AFRICA",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t0": 149.7333,
+   "t1": 153.9333,
+   "kind": "number",
+   "tin": "flash",
+   "kicker": "Today",
+   "value": 400,
+   "prefix": ">",
+   "suffix": " million",
+   "label": "people speak Arabic every day",
+   "src": "UNESCO"
+  },
+  {
+   "t0": 153.9333,
+   "t1": 165.4333,
+   "kind": "map",
+   "tin": "fade",
+   "map": "maps/modern.json",
+   "land": {
+    "Syria": "ally",
+    "Egypt": "ally",
+    "Libya": "ally",
+    "Tunisia": "ally",
+    "Algeria": "ally",
+    "Morocco": "ally",
+    "Mauritania": "ally",
+    "Sudan": "ally",
+    "Saudi Arabia": "ally",
+    "Yemen": "ally",
+    "Oman": "ally",
+    "United Arab Emirates": "ally",
+    "Qatar": "ally",
+    "Kuwait": "ally",
+    "Bahrain": "ally",
+    "Iraq": "ally",
+    "Jordan": "ally",
+    "Lebanon": "ally"
+   },
+   "cam": [
+    {
+     "t": 0.008,
+     "ll": [
+      24,
+      26
+     ],
+     "z": 0.5
+    },
+    {
+     "t": 4.429,
+     "ll": [
+      26,
+      26
+     ],
+     "z": 0.56
+    },
+    {
+     "t": 6.695,
+     "ll": [
+      38,
+      30
+     ],
+     "z": 0.85
+    },
+    {
+     "t": 11.496,
+     "ll": [
+      38,
+      30
+     ],
+     "z": 0.9
+    }
+   ],
+   "ovs": [
+    {
+     "kind": "headline",
+     "t0": 154.031,
+     "t1": 159.01,
+     "text": "Where did the Arabs come from?",
+     "hl": "Arabs",
+     "top": 120
+    },
+    {
+     "kind": "thesis",
+     "t0": 159.262,
+     "t1": 165.329,
+     "not": "one city, one day",
+     "yes": "Language made them a people"
+    },
+    {
+     "kind": "fadeout",
+     "t0": 164.429,
+     "t1": 165.429
+    }
+   ]
+  }
+ ]
+}
