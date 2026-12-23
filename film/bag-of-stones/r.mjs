@@ -1,0 +1,7 @@
+import {createRequire} from 'module';import {spawn,execFileSync} from 'child_process';import fs from 'fs';const {chromium}=createRequire('/')('playwright');
+const [m,...a]=process.argv.slice(2);const b=await chromium.launch();const env=JSON.parse(fs.readFileSync('env.json'));
+const mk=async()=>{const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+process.cwd()+'/film.html');await p.evaluate(e=>{ENV=e},env);return p};
+const shot=(p,t)=>p.evaluate(t=>{draw(t);return c.toDataURL('image/jpeg',.94).slice(23)},t);
+if(m=='s'){const p=await mk();fs.mkdirSync('st',{recursive:true});fs.readdirSync('st').forEach(f=>fs.unlinkSync('st/'+f));let i=0;for(const t of a[0].split(','))fs.writeFileSync(`st/${String(i++).padStart(2,'0')}.jpg`,Buffer.from(await shot(p,+t),'base64'));execFileSync('ffmpeg',['-v','error','-y','-i','st/%02d.jpg','-vf',`scale=${a[2]||640}:-1,tile=${a[1]}`,'-frames:v','1','sheet.jpg'])}
+else{const N=1860,K=4;await Promise.all([...Array(K).keys()].map(async k=>{const p=await mk(),f=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-r','30','-i','-','-c:v','libx264','-threads','1','-preset','faster','-crf','21','-pix_fmt','yuv420p',`p${k}.mp4`],{stdio:['pipe','inherit','inherit']});for(let i=N*k/K;i<N*(k+1)/K;i++)if(!f.stdin.write(Buffer.from(await shot(p,i/30),'base64')))await new Promise(r=>f.stdin.once('drain',r));f.stdin.end();await new Promise(r=>f.on('close',r));console.log('part',k)}))}
+await b.close();
