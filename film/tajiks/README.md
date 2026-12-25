@@ -6,4 +6,6 @@
 4. `python3 photos.py; python3 assets.py; python3 audio.py`
 5. `node r.mjs s 3,9,15 3x1` (кадрҳои санҷишӣ) ё `node r.mjs v` (чор қисм `p0..p3.mp4`), баъд бо ffmpeg якҷоя кунед.
 
+6. `node cover.mjs`: ду обложка, `cover_A.jpg` (расм) ва `cover_B.jpg` (бо сурати С1).
+
 Манбаъҳо: овоз ElevenLabs (David); харита Natural Earth ва Terrain Tiles (AWS); парчам flag-icons (MIT); мусиқӣ аслӣ, дар `audio.py`.
