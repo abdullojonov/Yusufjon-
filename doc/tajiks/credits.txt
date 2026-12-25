@@ -1,1 +1,5 @@
 English voice: ElevenLabs (elevenlabs.io), voice David
+Map data: Natural Earth (public domain)
+Relief: Terrain Tiles on AWS (SRTM, GMTED2010, ETOPO1)
+Flag: flag-icons (MIT, Panayiotis Lipiridis)
+Music: original
