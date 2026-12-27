@@ -1,0 +1,356 @@
+[
+{
+"shot": "pov",
+"text": "You open your eyes.",
+"t0": 0.9,
+"t1": 2.627
+},
+{
+"shot": "pov",
+"text": "White.",
+"t0": 3.177,
+"t1": 3.876
+},
+{
+"shot": "hand",
+"text": "You try to move a finger.",
+"t0": 4.626,
+"t1": 6.423
+},
+{
+"shot": "hand",
+"text": "Nothing.",
+"t0": 6.773,
+"t1": 7.607
+},
+{
+"shot": "scream",
+"text": "You try to scream. The snow swallows it.",
+"t0": 8.207,
+"t1": 10.948
+},
+{
+"shot": "updown",
+"text": "You don't know which way is up.",
+"t0": 11.498,
+"t1": 13.393
+},
+{
+"shot": "car",
+"text": "And you forgot something. Something small, that blinks.",
+"t0": 13.893,
+"t1": 17.097
+},
+{
+"shot": "car",
+"text": "Right now, it's in your car.",
+"t0": 17.447,
+"t1": 19.472
+},
+{
+"shot": "crow",
+"text": "Hello. I'm the crow. I'll be sitting on top of you today.",
+"t0": 20.372,
+"t1": 24.01
+},
+{
+"shot": "rewind",
+"text": "You have about ten minutes of good odds. So let's use one of them to go back.",
+"t0": 24.41,
+"t1": 28.887
+},
+{
+"shot": "alps",
+"text": "Saturday. Blue sky. Fresh snow. You and Max are one gate away from the perfect run.",
+"t0": 29.387,
+"t1": 35.165
+},
+{
+"shot": "gate",
+"text": "The gate says closed. But it says it very quietly.",
+"t0": 35.515,
+"t1": 38.973
+},
+{
+"shot": "angle",
+"text": "The slope is thirty-eight degrees. Perfect for skiing. Also perfect for avalanches. Most of them start between thirty and forty-five.",
+"t0": 39.473,
+"t1": 48.666
+},
+{
+"shot": "layers",
+"text": "And under the fresh snow hides an old, weak layer. Picture a mattress, lying on marbles.",
+"t0": 49.116,
+"t1": 54.982
+},
+{
+"shot": "ski",
+"text": "You go first. One turn. Two turns.",
+"t0": 55.482,
+"t1": 58.275
+},
+{
+"shot": "whumpf",
+"text": "Whumpf.",
+"t0": 58.875,
+"t1": 59.621
+},
+{
+"shot": "crack",
+"text": "A crack runs across the whole slope.",
+"t0": 60.421,
+"t1": 63.022
+},
+{
+"shot": "nine",
+"text": "In nine out of ten avalanche accidents, the slide is set off by the victim, or by someone with them. Today, that's you. Congratulations.",
+"t0": 63.322,
+"t1": 72.945
+},
+{
+"shot": "leaves",
+"text": "The ground doesn't shake. It leaves.",
+"t0": 73.545,
+"t1": 75.912
+},
+{
+"shot": "speed",
+"text": "An average dry avalanche moves at eighty miles an hour.",
+"t0": 76.512,
+"t1": 80.613
+},
+{
+"shot": "tumble",
+"text": "You lose a ski. Then a glove. Then the sky.",
+"t0": 80.913,
+"t1": 84.12
+},
+{
+"shot": "second",
+"text": "It slows down. You have one second to get a hand in front of your face.",
+"t0": 84.62,
+"t1": 89.193
+},
+{
+"shot": "second",
+"text": "You spend it looking for your glove.",
+"t0": 89.493,
+"t1": 92.012
+},
+{
+"shot": "stop",
+"text": "And then it stops. And the snow sets, like concrete.",
+"t0": 92.612,
+"t1": 96.118
+},
+{
+"shot": "clock",
+"text": "Start the clock.",
+"t0": 97.018,
+"t1": 98.24
+},
+{
+"shot": "m1",
+"text": "Minute one. There is one meter of snow above you. On your body, that's roughly a quarter of a ton.",
+"t0": 98.84,
+"t1": 104.987
+},
+{
+"shot": "m1",
+"text": "Your chest can't open. Every breath is a sip.",
+"t0": 105.287,
+"t1": 108.521
+},
+{
+"shot": "spit",
+"text": "Maybe you've heard the trick. Spit, and see which way it falls. Great. Now you know where up is.",
+"t0": 109.021,
+"t1": 115.131
+},
+{
+"shot": "spit",
+"text": "And you still can't move.",
+"t0": 115.481,
+"t1": 117.283
+},
+{
+"shot": "m3",
+"text": "Minute three. Here's the strange part. The snow around you is more than half air. So why are you suffocating?",
+"t0": 117.883,
+"t1": 124.712
+},
+{
+"shot": "mask",
+"text": "Because of your own breath. It's warm, and it's wet. It freezes on the snow around your mouth, into a thin mask of ice.",
+"t0": 125.212,
+"t1": 133.052
+},
+{
+"shot": "mask",
+"text": "You are closing the door from the inside.",
+"t0": 133.402,
+"t1": 135.953
+},
+{
+"shot": "m6",
+"text": "Minute six. With every breath, you inhale what you just breathed out. Carbon dioxide climbs. Your heart pounds. Your body screams: breathe faster.",
+"t0": 136.553,
+"t1": 146.418
+},
+{
+"shot": "m6",
+"text": "That is the worst advice it has ever given you.",
+"t0": 146.718,
+"t1": 149.85
+},
+{
+"shot": "quiz",
+"text": "Quick question. What kills most people in an avalanche? A. The cold. B. The impact. C. No air.",
+"t0": 150.45,
+"t1": 156.988
+},
+{
+"shot": "answer",
+"text": "It's C. About three out of four. The cold rarely gets the chance.",
+"t0": 159.188,
+"t1": 163.517
+},
+{
+"shot": "curve",
+"text": "Minute ten. Of the people dug out by now, ninety-one percent are alive. Five minutes later, it's seventy-six. And the line keeps falling.",
+"t0": 164.117,
+"t1": 173.606
+},
+{
+"shot": "calm",
+"text": "Minute twelve. Suddenly, it stops being scary. You're calm. You're sleepy.",
+"t0": 174.206,
+"t1": 179.067
+},
+{
+"shot": "brain",
+"text": "That isn't peace. That's your brain, running out of oxygen.",
+"t0": 179.467,
+"t1": 183.163
+},
+{
+"shot": "search",
+"text": "Above you, Max is searching. He has a shovel. He has a beacon. But yours is blinking in an empty car, two kilometers away.",
+"t0": 183.863,
+"t1": 191.996
+},
+{
+"shot": "ontop",
+"text": "He is standing right on top of you. He doesn't know.",
+"t0": 192.596,
+"t1": 195.846
+},
+{
+"shot": "ontop",
+"text": "I do. But nobody ever asks the crow.",
+"t0": 196.546,
+"t1": 199.197
+},
+{
+"shot": "case",
+"text": "Some people do beat the clock. February, twenty twenty-six. Washington State. A small slide buries a man who is skiing alone.",
+"t0": 200.197,
+"t1": 209.042
+},
+{
+"shot": "ball",
+"text": "With one free arm, he clears a space in front of his face. About the size of a beach ball.",
+"t0": 209.392,
+"t1": 215.348
+},
+{
+"shot": "phone",
+"text": "His wife can't reach him. So she checks the location of his phone.",
+"t0": 215.698,
+"t1": 219.682
+},
+{
+"shot": "found",
+"text": "About four hours later, rescuers dig him out. Unconscious. Broken leg. Breathing.",
+"t0": 220.082,
+"t1": 225.786
+},
+{
+"shot": "ball2",
+"text": "A beach ball of air. That's what bought him the time.",
+"t0": 226.386,
+"t1": 229.623
+},
+{
+"shot": "again",
+"text": "So let's try your Saturday again. With three small changes.",
+"t0": 230.323,
+"t1": 234.187
+},
+{
+"shot": "r1",
+"text": "One. Read the avalanche forecast before you go. It's free. And if the gate says closed, it's closed.",
+"t0": 234.687,
+"t1": 241.265
+},
+{
+"shot": "r2",
+"text": "Two. Beacon, shovel, probe. On every person, and switched on. When your friends do the digging, your odds are about three times better.",
+"t0": 241.715,
+"t1": 250.179
+},
+{
+"shot": "r3",
+"text": "Three. If it catches you, fight to stay on top. And before it stops, get a hand in front of your face.",
+"t0": 250.629,
+"t1": 257.195
+},
+{
+"shot": "redo",
+"text": "Saturday. Blue sky. You clip the beacon to your chest. It blinks. You pick a safer slope. And the mountain still says:",
+"t0": 257.895,
+"t1": 265.487
+},
+{
+"shot": "whumpf2",
+"text": "Whumpf.",
+"t0": 265.737,
+"t1": 266.482
+},
+{
+"shot": "pocket",
+"text": "White. Dark. But this time, your hand is in front of your face.",
+"t0": 267.182,
+"t1": 271.245
+},
+{
+"shot": "dig",
+"text": "Minute one. Minute four. Minute seven. Something scrapes above you.",
+"t0": 271.745,
+"t1": 275.913
+},
+{
+"shot": "light",
+"text": "Light.",
+"t0": 276.613,
+"t1": 277.343
+},
+{
+"shot": "max",
+"text": "And Max. Crying. With snow in his beard. The most beautiful thing you have ever seen.",
+"t0": 278.143,
+"t1": 283.579
+},
+{
+"shot": "lunch",
+"text": "I'm a crow. Honestly, I was hoping for lunch. But this is nicer.",
+"t0": 284.379,
+"t1": 288.777
+},
+{
+"shot": "end",
+"text": "Tell me in the comments what you want to feel next. And clip on your beacon.",
+"t0": 289.377,
+"t1": 293.775
+}
+]
