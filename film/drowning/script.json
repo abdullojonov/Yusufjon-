@@ -1,0 +1,272 @@
+[
+[
+"hook",
+"You are drowning.",
+0.9
+],
+[
+"hook",
+"Your best friend is on the beach. He's looking right at you.",
+0.6
+],
+[
+"hook",
+"And he waves.",
+0.9
+],
+[
+"hook",
+"Because from there, it looks like you're playing.",
+0.8
+],
+[
+"crow",
+"Hello. I'm the crow. Today, I came for the french fries.",
+0.5
+],
+[
+"crow",
+"Drowning doesn't look like drowning. So let's go back ten minutes, and look again.",
+0.7
+],
+[
+"beach",
+"Saturday. Hot sand. You and Max find an empty beach.",
+0.5
+],
+[
+"gap",
+"Waves on the left. Waves on the right. And in the middle, a calm, flat, beautiful path.",
+0.5
+],
+[
+"gap",
+"You think: perfect. I'll swim there.",
+0.7
+],
+[
+"flag",
+"There is also a red flag. You think it's a decoration.",
+0.8
+],
+[
+"rip",
+"That calm path is a rip current. It's like a river, running out to sea.",
+0.5
+],
+[
+"rip",
+"Some of them move at eight feet per second. That's faster than any Olympic swimmer. And you are not an Olympic swimmer.",
+0.7
+],
+[
+"ant",
+"You look back. Max is now the size of an ant.",
+0.6
+],
+[
+"away",
+"Here's the strange part. The current doesn't pull you under. It only pulls you away.",
+0.5
+],
+[
+"fight",
+"The real danger is your next idea. To swim straight back.",
+0.6
+],
+[
+"fight",
+"You swim. One minute. Two minutes. The beach doesn't get closer.",
+0.5
+],
+[
+"fight",
+"Your arms turn into wet bread.",
+0.9
+],
+[
+"mouth",
+"Now the water is at your mouth.",
+0.6
+],
+[
+"shout",
+"You want to shout. But shouting needs air. And your body has decided: air is only for breathing.",
+0.6
+],
+[
+"arms",
+"You want to wave. But your arms don't listen anymore. They push down on the water, again and again, just to lift your mouth.",
+0.6
+],
+[
+"ladder",
+"No screaming. Almost no splashing. You look like someone climbing a ladder that isn't there.",
+0.6
+],
+[
+"sixty",
+"From here, you have twenty to sixty seconds.",
+0.9
+],
+[
+"quiz",
+"Quick question. Who is drowning? A. The man who is waving and screaming. B. The woman who is quietly looking at the sky.",
+2.5
+],
+[
+"answer",
+"It's B. The man needs help too. But he still has air to scream.",
+0.8
+],
+[
+"under",
+"Your head goes under.",
+0.8
+],
+[
+"hold",
+"You hold your breath. At best, you have about a minute.",
+0.5
+],
+[
+"co2",
+"Carbon dioxide climbs. Every part of you wants one thing. Breathe.",
+0.7
+],
+[
+"breath",
+"And then, it's not your decision anymore. Your body breathes in.",
+0.9
+],
+[
+"cough",
+"Water. You cough. And after the cough comes another breath.",
+0.6
+],
+[
+"throat",
+"Sometimes, the throat snaps shut. It keeps the water out. It also keeps the air out.",
+0.6
+],
+[
+"lungs",
+"And no, your lungs don't have to fill up. Less than one cup of water is enough to stop them from working properly.",
+0.7
+],
+[
+"dark",
+"Then, the lights go out. No slow music. No tunnel. Just no oxygen.",
+0.8
+],
+[
+"heart",
+"Your heart runs fast. Then slow. Then it stops. All of it takes a few minutes. Sometimes less.",
+1.0
+],
+[
+"photo",
+"On the beach, Max takes a photo of the sea. You are in it.",
+1.0
+],
+[
+"photo",
+"I saw everything. But nobody ever asks the crow.",
+1.0
+],
+[
+"okene",
+"Some people do beat the water. May, twenty thirteen. Near Nigeria, a tugboat turns over, and sinks to thirty meters.",
+0.5
+],
+[
+"okene",
+"In the dark, the ship's cook finds one thing. A pocket of air.",
+0.5
+],
+[
+"okene",
+"He waits there for about sixty hours. With one bottle of Coke.",
+0.7
+],
+[
+"hand",
+"Then divers come. They are looking for bodies. One of them sees a hand. And the hand moves.",
+1.0
+],
+[
+"diver",
+"His name is Harrison Okene. He was the only one who lived. And today, he works as a diver.",
+0.9
+],
+[
+"again",
+"So let's try your Saturday again. With three small changes.",
+0.6
+],
+[
+"r1",
+"One. If the flag is red, stay on the sand. And swim where there is a lifeguard.",
+0.6
+],
+[
+"r2",
+"Two. If the sea takes you, don't fight it. Float. Head back, ears in the water, arms and legs wide. Breathe.",
+0.5
+],
+[
+"r2",
+"Then call for help. Or swim along the beach, not toward it.",
+0.7
+],
+[
+"r3",
+"Three. If a friend goes quiet in the water, ask: are you okay? No answer? Then you have seconds.",
+0.6
+],
+[
+"r3",
+"Call for help. Throw something that floats. But don't jump in after them. Or I'll have two lunches.",
+0.7
+],
+[
+"cpr",
+"And if someone isn't breathing, call an ambulance, and start CPR. With rescue breaths. Because what they need most is air.",
+0.9
+],
+[
+"redo",
+"Saturday. Hot sand. The flag is yellow. There is a lifeguard. And the sea still says: come with me.",
+0.8
+],
+[
+"float",
+"But this time, you don't fight. You lie back. The sky is huge. You breathe.",
+0.8
+],
+[
+"float",
+"One minute. Your heart slows down. You lift one arm.",
+0.7
+],
+[
+"max",
+"And this time, Max doesn't wave back. He runs.",
+0.9
+],
+[
+"sand",
+"Ten minutes later, you're on the sand. In a towel. Max is crying. Again.",
+0.8
+],
+[
+"fries",
+"Your french fries are gone. That was me.",
+0.9
+],
+[
+"end",
+"Tell me in the comments what you want to feel next. And in the water, watch your friends. Especially the quiet ones.",
+2.5
+]
+]
