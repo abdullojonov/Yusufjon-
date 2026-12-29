@@ -1,0 +1,9 @@
+geo/
+photos/
+*.jpg
+*.mp4
+*.wav
+assets.js
+st/
+font/
+film.html

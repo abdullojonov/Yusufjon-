@@ -1,0 +1,6 @@
+English voice: ElevenLabs (elevenlabs.io), voice Dan
+Map data: Natural Earth (public domain)
+Relief: Terrain Tiles on AWS (SRTM, GMTED2010, ETOPO1)
+Old Turkic letters: Noto Sans Old Turkic (SIL Open Font License)
+Music, stone, wolf and other drawings: original
+Photos (mountains, forge, valley, riders, caravanserai, Cappadocia, Hagia Sophia): authors not known yet, add them here
