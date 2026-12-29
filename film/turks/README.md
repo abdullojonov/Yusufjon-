@@ -7,6 +7,8 @@
 5. `python3 photos.py; python3 assets.py; python3 audio.py; python3 build.py` (`build.py` функсияҳои умумиро аз `../tajiks/film.html` ва саҳнаҳоро аз `scenes.js` мегирад).
 6. `node r.mjs s 3,9,15 3x1` (кадрҳои санҷишӣ) ё `node r.mjs v` (чор қисм `p0..p3.mp4`), баъд бо ffmpeg якҷоя кунед.
 
+7. `node cover.mjs`: ду обложка, `cover_A.jpg` (расм) ва `cover_B.jpg` (бо сурати С3).
+
 `align.py МАТН OVOZ.wav` (pocketsphinx, 16 кГц моно) вақти ҳар ибораро аз овоз мегирад.
 
 Ҳарфҳои санг калимаҳои маълуми туркии қадиманд (Türk, Tengri, Kültigin, Bilge, Qaghan), ки такрор мешаванд. Ин матни аслии санг нест.
