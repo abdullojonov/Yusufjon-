@@ -12,3 +12,9 @@
 `align.py МАТН OVOZ.wav` (pocketsphinx, 16 кГц моно) вақти ҳар ибораро аз овоз мегирад.
 
 Ҳарфҳои санг калимаҳои маълуми туркии қадиманд (Türk, Tengri, Kültigin, Bilge, Qaghan), ки такрор мешаванд. Ин матни аслии санг нест.
+
+## Нусхаи дуюм: пурра кашидашуда, бе сурат
+
+Саҳнаҳо дар `drawn.js`. Суратҳо лозим нестанд, танҳо харитаҳо, шрифт ва овоз.
+
+`python3 assets.py; python3 audio.py drawn; python3 build.py drawn; FILM=film_drawn.html node r.mjs v` (қисмҳо: `dp0..dp3.mp4`, овоз: `mix_drawn.wav`).
